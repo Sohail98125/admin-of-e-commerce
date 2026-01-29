@@ -1,0 +1,113 @@
+.navbar {
+  width: 100%;
+  height: 64px;
+  background: whitesmoke;
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.navbar-logo img {
+  height: 40px;
+  width: auto;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.navbar-logo img:hover {
+  transform: scale(1.06);
+}
+
+.navbar h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: black;
+  margin-left: 300px;
+} 
+@media (max-width: 480px) {
+
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    height: auto;
+    padding: 0.5rem 1rem;
+  }
+
+  .navbar-logo {
+    gap: 0.5rem;
+  }
+
+  .navbar-logo img {
+    height: 30px;
+  }
+
+  .navbar h2 {
+    font-size: 1rem;
+    margin-left: 0;
+    margin-top: 5px;
+    text-align: left;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .navbar {
+    flex-direction: row;
+    justify-content: space-between;
+    padding: 0 1.5rem;
+    height: 60px;
+  }
+
+  .navbar-logo img {
+    height: 35px;
+  }
+
+  .navbar h2 {
+    font-size: 1.1rem;
+    margin-left: 0;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .navbar {
+    height: 64px;
+    padding: 0 2rem;
+  }
+
+  .navbar-logo img {
+    height: 38px;
+  }
+
+  .navbar h2 {
+    font-size: 1.2rem;
+    margin-left: 150px;
+  }
+}
+@media (min-width: 1200px) {
+
+  .navbar {
+    height: 64px;
+    padding: 0 2rem;
+  }
+
+  .navbar-logo img {
+    height: 40px;
+  }
+
+  .navbar h2 {
+    font-size: 1.25rem;
+    margin-left: 300px; /* keeps desktop spacing */
+  }
+}

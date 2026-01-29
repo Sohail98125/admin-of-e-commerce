@@ -1,0 +1,180 @@
+.sidebar {
+    width: 220px;
+    height: 100vh;
+    background-color: rgb(67, 63, 63);
+    color: white;
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem 1rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+}
+
+.sidebar-title {
+    margin-bottom: 2rem;
+    text-align: center;
+    font-size: larger;
+    font-weight: 500;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+    flex: 1;
+}
+
+.sidebar ul li {
+    margin: 1rem 0;
+    height: 20px;
+    width: 80px;
+    padding-left: 5px;
+    font-size: large;
+    font-weight: 400;
+
+}
+
+.sidebar ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    transition: all 0.2s ease;
+}
+
+.sidebar ul li a:hover {
+    transform: translateX(5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+
+.logout-btn {
+    background: linear-gradient(90deg, #ef4444, #dc2626);
+    border: none;
+    color: white;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.logout-btn:hover {
+    background: #c62828;
+    transform: translateY(-5px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.12);
+}
+@media (max-width: 480px) {
+
+  .sidebar {
+    width: 100%;
+    height: auto;
+    position: relative;
+    flex-direction: row;
+    padding: 10px;
+    overflow-x: auto;
+  }
+
+  .sidebar-title {
+    font-size: 16px;
+    margin-bottom: 1rem;
+    flex: 1;
+    text-align: left;
+  }
+
+  .sidebar ul {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    flex: 3;
+  }
+
+  .sidebar ul li {
+    height: auto;
+    width: auto;
+    margin: 0 5px;
+    padding-left: 0;
+  }
+
+  .sidebar ul li a {
+    font-size: 14px;
+    padding: 5px 8px;
+  }
+
+  .logout-btn {
+    padding: 8px 12px;
+    font-size: 14px;
+    margin-top: 0;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .sidebar {
+    width: 180px;
+    height: 100vh;
+    padding: 1rem;
+  }
+
+  .sidebar-title {
+    font-size: 18px;
+    margin-bottom: 1.5rem;
+  }
+
+  .sidebar ul li {
+    font-size: 16px;
+    width: auto;
+  }
+
+  .sidebar ul li a {
+    font-size: 16px;
+  }
+
+  .logout-btn {
+    padding: 8px 10px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .sidebar {
+    width: 200px;
+    height: 100vh;
+    padding: 1.5rem 1rem;
+  }
+
+  .sidebar-title {
+    font-size: larger;
+  }
+
+  .sidebar ul li {
+    width: auto;
+    font-size: 16px;
+  }
+
+  .logout-btn {
+    padding: 10px;
+    font-size: 15px;
+  }
+}
+@media (min-width: 1200px) {
+
+  .sidebar {
+    width: 220px;
+    height: 100vh;
+    padding: 1.5rem 1rem;
+  }
+
+  .sidebar-title {
+    font-size: larger;
+    margin-bottom: 2rem;
+  }
+
+  .sidebar ul li {
+    width: 80px;
+    font-size: large;
+  }
+
+  .logout-btn {
+    padding: 10px;
+    font-size: 16px;
+  }
+}

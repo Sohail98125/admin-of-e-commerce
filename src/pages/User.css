@@ -1,0 +1,194 @@
+.user{
+  display: flex;
+}
+
+.user-content {
+  margin-left: 220px;
+  width: calc(100% - 220px);
+  padding: 1.5rem;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+.main-content h3{
+  margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+
+.user-table{
+   width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0, 0.5);
+  font-size: small;
+}
+
+.user-table th,
+.user-table td{
+    border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+}
+
+.user-table th{
+  background-color: rgb(67, 63, 63);
+  color: white;
+}
+
+.role-btn,
+.user-delete-btn,
+.block-btn{
+   padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 2px;
+  color: white;
+}
+
+.role-btn{
+   background: #3b82f6;
+  color: white;
+}
+
+.user-delete-btn{
+    background: #ef4444;
+  color: white;
+}
+
+.block-btn{
+  background: #010915;
+  color: white;
+}
+
+.role-btn:active{
+    background: #1d4ed8;
+}
+
+.user-delete-btn:active{
+   background: #b91c1c;
+}
+
+.block-btn:active{
+    background: #071230;
+}
+@media (max-width: 480px) {
+
+  .user {
+    flex-direction: column;
+  }
+
+  .user-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .user-table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+  }
+
+  .user-table th,
+  .user-table td {
+    padding: 6px 8px;
+  }
+
+  .role-btn,
+  .user-delete-btn,
+  .block-btn {
+    padding: 4px 6px;
+    font-size: 12px;
+    margin: 1px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .user {
+    flex-direction: row;
+  }
+
+  .user-content {
+    margin-left: 180px; /* Adjust for tablet sidebar */
+    width: calc(100% - 180px);
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .user-table {
+    font-size: 13px;
+  }
+
+  .role-btn,
+  .user-delete-btn,
+  .block-btn {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .user {
+    flex-direction: row;
+  }
+
+  .user-content {
+    margin-left: 200px;
+    width: calc(100% - 200px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .user-table {
+    font-size: 14px;
+  }
+
+  .role-btn,
+  .user-delete-btn,
+  .block-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 1200px) {
+
+  .user {
+    flex-direction: row;
+  }
+
+  .user-content {
+    margin-left: 220px;
+    width: calc(100% - 220px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .user-table {
+    font-size: 14px;
+  }
+
+  .role-btn,
+  .user-delete-btn,
+  .block-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}

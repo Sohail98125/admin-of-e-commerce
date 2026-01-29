@@ -1,0 +1,185 @@
+.order {
+  display: flex;
+}
+
+.order-content {
+  margin-left: 220px;
+  width: calc(100% - 220px);
+  padding: 1.5rem;
+  background: #f5f6fa;
+  height: 100%;
+}
+
+.main-content h3 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.order-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  background: white;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0, 0.5);
+  font-size: small;
+}
+
+.order-table th,
+.order-table td {
+  border: 1px solid #ddd;
+  padding: 10px;
+  text-align: center;
+
+}
+
+.order-table td li {
+  list-style: none;
+}
+
+.order-table th {
+  background-color: rgb(67, 63, 63);
+  color: white;
+  font-size: x-small;
+}
+
+.update-btn,
+.order-delete-btn {
+  padding: 6px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin: 2px;
+  color: white;
+}
+
+.update-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.order-delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.update-btn:active {
+  background: #1d4ed8;
+}
+
+.order-delete-btn:active{
+  background: #b91c1c;
+}
+@media (max-width: 480px) {
+
+  .order {
+    flex-direction: column;
+  }
+
+  .order-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .order-table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+  }
+
+  .order-table th,
+  .order-table td {
+    padding: 6px 8px;
+  }
+
+  .update-btn,
+  .order-delete-btn {
+    padding: 4px 8px;
+    font-size: 12px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .order {
+    flex-direction: row;
+  }
+
+  .order-content {
+    margin-left: 180px; /* Adjust if using tablet sidebar */
+    width: calc(100% - 180px);
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .order-table {
+    font-size: 13px;
+  }
+
+  .update-btn,
+  .order-delete-btn {
+    padding: 5px 10px;
+    font-size: 13px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .order {
+    flex-direction: row;
+  }
+
+  .order-content {
+    margin-left: 200px;
+    width: calc(100% - 200px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .order-table {
+    font-size: 14px;
+  }
+
+  .update-btn,
+  .order-delete-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}
+@media (min-width: 1200px) {
+
+  .order {
+    flex-direction: row;
+  }
+
+  .order-content {
+    margin-left: 220px;
+    width: calc(100% - 220px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .order-table {
+    font-size: small;
+  }
+
+  .update-btn,
+  .order-delete-btn {
+    padding: 6px 12px;
+    font-size: 14px;
+  }
+}

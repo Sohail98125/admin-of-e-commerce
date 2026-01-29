@@ -1,0 +1,299 @@
+.product-container{
+  display: flex;
+}
+
+.product-content {
+  margin-left: 220px;
+  width: calc(100% - 220px);
+  padding: 1.5rem;
+  background: #f5f6fa;
+  min-height: 100vh;
+}
+
+.main-content h3{
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+
+.product-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+    border-collapse: collapse;
+  background: white;
+  padding: 1rem;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+.product-form input,
+.product-form textarea {
+  flex: 1;
+  min-width: 180px;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.product-form button {
+  background: #2563eb;
+  color: white;
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.product-form button:active {
+  background: #1e40af;
+}
+
+.product-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.product-table th,
+.product-table td {
+  border-bottom: 1px solid #e2e8f0;
+ border:2px solid #ddd;
+  padding: 12px;
+  text-align: left;
+   text-align: center; 
+  vertical-align: middle;
+}
+
+.product-table th {
+background-color: rgb(67, 63, 63);
+  color: white;
+}
+
+.product-img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-right: 5px;
+}
+
+.edit-btn {
+  background: #3b82f6;
+  color: white;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #1d4ed8;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.product-table img{
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  align-items: center;
+}
+@media (max-width: 480px) {
+
+  .product-container {
+    flex-direction: column;
+  }
+
+  .product-content {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .product-form {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .product-form input,
+  .product-form textarea {
+    min-width: 100%;
+  }
+
+  .product-form button {
+    width: 100%;
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .product-table {
+    font-size: 12px;
+    display: block;
+    overflow-x: auto;
+    width: 100%;
+  }
+
+  .product-table th,
+  .product-table td {
+    padding: 6px 8px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 4px 6px;
+    font-size: 12px;
+  }
+
+  .product-table img {
+    width: 60px;
+    height: 60px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+
+  .product-container {
+    flex-direction: row;
+  }
+
+  .product-content {
+    margin-left: 180px; /* adjust according to tablet sidebar */
+    width: calc(100% - 180px);
+    padding: 1rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .product-form input,
+  .product-form textarea {
+    min-width: 140px;
+  }
+
+  .product-form button {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+
+  .product-table {
+    font-size: 13px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 5px 8px;
+    font-size: 13px;
+  }
+
+  .product-table img {
+    width: 80px;
+    height: 80px;
+  }
+}
+@media (min-width: 769px) and (max-width: 1024px) {
+
+  .product-container {
+    flex-direction: row;
+  }
+
+  .product-content {
+    margin-left: 200px;
+    width: calc(100% - 200px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .product-form input,
+  .product-form textarea {
+    min-width: 160px;
+  }
+
+  .product-form button {
+    padding: 9px 14px;
+    font-size: 14px;
+  }
+
+  .product-table {
+    font-size: 14px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .product-table img {
+    width: 90px;
+    height: 90px;
+  }
+}
+@media (min-width: 1200px) {
+
+  .product-container {
+    flex-direction: row;
+  }
+
+  .product-content {
+    margin-left: 220px;
+    width: calc(100% - 220px);
+    padding: 1.5rem;
+  }
+
+  .main-content h3 {
+    font-size: 1.25rem;
+  }
+
+  .product-form input,
+  .product-form textarea {
+    min-width: 180px;
+  }
+
+  .product-form button {
+    padding: 10px 15px;
+    font-size: 14px;
+  }
+
+  .product-table {
+    font-size: 14px;
+  }
+
+  .edit-btn,
+  .delete-btn {
+    padding: 6px 10px;
+    font-size: 14px;
+  }
+
+  .product-table img {
+    width: 100px;
+    height: 100px;
+  }
+}
